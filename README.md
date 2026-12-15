@@ -1,5 +1,10 @@
 # Itapevi em Dados
 
+[![CI](https://github.com/marcelorayzen/Itapevi-em-Dados/actions/workflows/ci.yml/badge.svg)](https://github.com/marcelorayzen/Itapevi-em-Dados/actions/workflows/ci.yml)
+[![Licença: Apache-2.0](https://img.shields.io/badge/licen%C3%A7a-Apache--2.0-blue.svg)](LICENSE)
+
+
+
 Observatório público de dados municipais que transforma fontes oficiais dispersas em consultas verificáveis. Cada resposta informa recorte, período, fonte, evidência e limitações.
 
 **Portal público:** [itapevi-em-dados.rayzen.com.br](https://itapevi-em-dados.rayzen.com.br/)
@@ -57,7 +62,23 @@ npm run db:migrate
 npm test
 ```
 
+```bash
+npm install
+cp .env.example .env
+docker compose up -d
+npm run db:migrate
+npm test
+```
+
 Consulte o [manual técnico](docs/USER_MANUAL.md). Credenciais, artefatos brutos e dados locais não devem ser versionados.
+
+## Qualidade
+
+O projeto é desenvolvido com o mesmo rigor de QA aplicado em produção:
+plano de testes em [QA_PLAN.md](QA_PLAN.md), suíte automatizada em
+`__tests__/` e integração contínua no GitHub Actions a cada push.
+Perguntas fora da cobertura publicada são tratadas como caso de teste:
+o sistema deve explicar a lacuna, nunca inventar uma resposta.
 
 ## Licença e dados
 
