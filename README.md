@@ -9,6 +9,8 @@ Observatório público de dados municipais que transforma fontes oficiais disper
 
 **Portal público:** [itapevi-em-dados.rayzen.com.br](https://itapevi-em-dados.rayzen.com.br/)
 
+![Portal Itapevi em Dados — consulta pública com fonte, período, cobertura e limites](docs/assets/portal-home.png)
+
 **Estado desta documentação:** para o que está realmente publicado, consulte o [estado atual do produto](docs/CURRENT_PUBLIC_PRODUCT_STATUS.md).
 
 ## Capacidades publicadas
